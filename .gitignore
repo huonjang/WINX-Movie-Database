@@ -1,0 +1,46 @@
+# Credentials / local configuration
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+credentials.json
+secrets.json
+
+# Database dumps / local data (do NOT ignore source .sql files)
+database/dumps/
+database/local/
+*_backup.sql
+*_dump.sql
+*.sql.gz
+*.dump
+*.bak
+*.sqlite
+*.sqlite3
+*.db
+
+# IDE / OS
+.idea/
+.vscode/
+*.swp
+.DS_Store
+Thumbs.db
+
+# Runtime dependencies / generated output
+node_modules/
+dist/
+build/
+coverage/
+__pycache__/
+.pytest_cache/
+.venv/
+venv/
+*.py[cod]
+*.log
+*.tmp
+
+# Exported archives and generated report artifacts
+*.zip
+*.rar
+*.7z
+~$*.docx
